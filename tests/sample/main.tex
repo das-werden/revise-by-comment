@@ -1,0 +1,71 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm,graphicx,booktabs,cleveref,natbib,xspace,mathtools}
+\graphicspath{{figures/}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem*{claim}{Claim}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\norm}[1]{\left\lVert #1 \right\rVert}
+\newcommand{\eg}{e.g.,\xspace}
+\newcommand{\ours}{\textsc{FastFit}\xspace}
+\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
+\DeclareMathOperator*{\argmin}{arg\,min}
+\DeclarePairedDelimiter{\abs}{\lvert}{\rvert}
+\title{A Small Sample Paper\thanks{Supported by nobody.}}
+\author{Ana Garc\'{\i}a\textsuperscript{1} \and J\"urgen M\"uller$^{2}$\\ \texttt{ana@example.org}}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+We study \ours, a method that is 20\% faster.  % trailing comment
+It works for $x\in\R^n$ \& more.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+Prior work \citep{smith20,doe19} and \citet[Thm.~2]{smith20} studied this; see \cref{sec:method,thm:main} and
+\Cref{tab:res}. Methods such as SGD (\eg momentum) are common.\footnote{A footnote with \emph{emphasis}.}
+Visit \url{https://example.org/a%20b} or \href{https://example.org}{the site}. \todo{tighten this}
+% a whole-line comment
+
+\input{sec/method}
+
+\section{Results}
+\begin{table}[t]
+\centering
+\caption{Accuracy on two datasets.\label{tab:res}}
+\begin{tabular}{lcc}
+\toprule
+Method & \multicolumn{2}{c}{Accuracy (\%)} \\
+\midrule
+Baseline & 90.1 & 85.0 \\
+\ours & $\mathbf{93.4}$ & 88.2 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{figure}[t]
+\centering
+\includegraphics[width=.5\linewidth]{curve}
+\caption{A training curve.}
+\label{fig:curve}
+\end{figure}
+\Cref{fig:curve} shows it, with error $\abs{e_t}\le\norm{w}$.
+\begin{itemize}
+\item First point.
+\item Second point with \verb|x_1 % y|.
+\end{itemize}
+\begin{description}
+\item[Speed] It is fast.
+\end{description}
+\paragraph{Ablation.} We ablate.
+
+\bibliographystyle{plainnat}
+\bibliography{refs}
+
+\appendix
+\section{Proofs}\label{app:proofs}
+\begin{proof}[Proof of \cref{thm:main}]
+By \eqref{eq:obj} and \cref{eq:obj}, done.
+\end{proof}
+\end{document}

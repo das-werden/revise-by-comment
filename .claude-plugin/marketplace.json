@@ -1,0 +1,14 @@
+{
+  "name": "revise-by-comment",
+  "description": "The revise-by-comment skill for revising LaTeX papers",
+  "owner": {
+    "name": "das-werden"
+  },
+  "plugins": [
+    {
+      "name": "revise-by-comment",
+      "source": "./",
+      "description": "Revise a LaTeX paper by commenting on a rendered HTML copy of it. Claude edits the source, rebuilds the page, and replies in each thread."
+    }
+  ]
+}

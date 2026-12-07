@@ -1,0 +1,17 @@
+{
+  "name": "revise-by-comment",
+  "displayName": "Revise by Comment",
+  "version": "0.1.0",
+  "description": "Revise a LaTeX paper by commenting on a rendered HTML copy of it. Claude edits the source, rebuilds the page, and replies in each thread.",
+  "keywords": [
+    "latex",
+    "academic-writing",
+    "revision",
+    "comments"
+  ],
+  "author": {
+    "name": "das-werden"
+  },
+  "repository": "https://github.com/das-werden/revise-by-comment",
+  "license": "MIT"
+}
